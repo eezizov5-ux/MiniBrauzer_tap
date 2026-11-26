@@ -1,4 +1,4 @@
-﻿namespace MiniBrauzer
+﻿namespace MiniBrauzer_tap
 {
     partial class Form1
     {
